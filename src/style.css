@@ -1,0 +1,25 @@
+header {
+    text-align: center;
+    border-bottom: 1px solid black;
+    padding: 0.5px;
+}
+
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+
+}
+
+.tarjetas-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+}
+
+@media (max-width: 600px) {
+    .tarjetas-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
